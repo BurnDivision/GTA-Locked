@@ -27,6 +27,11 @@ Act I is genuinely complete.
   on PowerStorm's desktop; never format memory cards; real-PS2 behaviour only from the user's reports.
 
 <!-- BEGIN global autonomous development directive (user, 2026-11-26) -->
+## DEFERRED - AWAITING EXPLICIT AUTHORIZATION (user, 2026-11-29)
+- Cross-platform multiplayer server on Mudbox (PS2 + Xbox ports); see D:\D2PS2\tree\docs\DEFERRED_MULTIPLAYER.md
+  (canonical: D:\D2Xbox\docs\DEFERRED_MULTIPLAYER.md). Do not implement, prototype, refactor for or deploy it
+  until the user authorizes it. Current objectives (Act I, Xbox/PS2 parity, 60 fps) are unchanged.
+
 # Global Autonomous Development and Repository Management Directive
 
 Applies to every project and session. Project-specific instructions (a project's own CLAUDE.md,
