@@ -6,7 +6,7 @@ The Diablo II PS2 port (D2PS2) is developed on the user's PC **PowerStorm** (Des
 
 ## Official project names (user, 2026-11-26; PS2 name changed 2026-11-28)
 - PlayStation 2 port (D2PS2): **Diablo II: Obsidian Calling** (formerly "Obsidian Rune Edition")
-- Original Xbox port: **Diablo II: Emerald Jewel Edition**
+- Original Xbox port: **Diablo II: Viridian Gate** (renamed by the user 2026-11-28; formerly "Emerald Jewel Edition")
 Use them in user-facing text; internal code names and paths stay.
 
 ## STANDING DIRECTIVE (user, 2026-11-26)
@@ -26,12 +26,12 @@ Act I is genuinely complete.
   changes without approval; the D2PS2 tree is committed locally and not pushed; never OneDrive; no keypresses
   on PowerStorm's desktop; never format memory cards; real-PS2 behaviour only from the user's reports.
 
-<!-- BEGIN global autonomous development directive (user, 2026-11-26) -->
 ## DEFERRED - AWAITING EXPLICIT AUTHORIZATION (user, 2026-11-29)
 - Cross-platform multiplayer server on Mudbox (PS2 + Xbox ports); see D:\D2PS2\tree\docs\DEFERRED_MULTIPLAYER.md
   (canonical: D:\D2Xbox\docs\DEFERRED_MULTIPLAYER.md). Do not implement, prototype, refactor for or deploy it
   until the user authorizes it. Current objectives (Act I, Xbox/PS2 parity, 60 fps) are unchanged.
 
+<!-- BEGIN global autonomous development directive (user, 2026-11-26) -->
 # Global Autonomous Development and Repository Management Directive
 
 Applies to every project and session. Project-specific instructions (a project's own CLAUDE.md,
