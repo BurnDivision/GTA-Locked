@@ -18,8 +18,9 @@ Act I is genuinely complete.
 - Any other user request is a temporary interruption: handle it, then return to Act I work automatically,
   unless the user explicitly changes or suspends the objective.
 - On every resume: recover the state from the persistent records on PowerStorm, check the agents (Codebox,
-  Cursor, local LLMs; Codex refuses D2 work), resume or reassign interrupted tasks, and start on the
-  highest-priority gameplay deficiency.
+  Cursor, local LLMs; Codex CLI is an authorized standard resource (user, 2026-11-29) but may refuse some D2
+  tasks: do those yourself), resume or reassign interrupted tasks, and start on the highest-priority gameplay
+  deficiency.
 - Distribute work to other agents and local LLMs to conserve premium usage (Codebox: light tasks only).
 - Do not stop after one fix, build, test pass or milestone; when blocked, try another approach or another task.
 - Limits: no destructive operations, no proprietary assets published, no new paid charges or permission
