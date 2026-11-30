@@ -47,6 +47,11 @@ hardware-validated console port that can be played from beginning to end as inte
   Xbox, except console labels and controls. Flag every PS2 gain the Xbox needs (and new .c files: add
   "NEW SOURCE: <path>" to the version's handoff note).
 
+## BUILD DELIVERY (user, 2026-11-30)
+- No uploads to file hosts (gofile etc.); older gofile links in notes are superseded.
+- Builds go to the PS2's MX4SIO by FTP only on the user's go, while the PS2 is running: MD5 integrity check,
+  keep a rollback copy of the previous ELF.
+
 ## DEFERRED - AWAITING EXPLICIT AUTHORIZATION (user, 2026-11-29)
 - Cross-platform multiplayer server on Mudbox (PS2 + Xbox ports); see D:\D2PS2\tree\docs\DEFERRED_MULTIPLAYER.md
   (canonical: D:\D2Xbox\docs\DEFERRED_MULTIPLAYER.md). Do not implement, prototype, refactor for or deploy it
