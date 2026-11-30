@@ -27,6 +27,26 @@ Act I is genuinely complete.
   changes without approval; the D2PS2 tree is committed locally and not pushed; never OneDrive; no keypresses
   on PowerStorm's desktop; never format memory cards; real-PS2 behaviour only from the user's reports.
 
+## QUALITY STANDARD (user, 2026-11-29, relayed by the coordinator session)
+"The objective is comprehensive functional completeness, behavioral fidelity, and release-quality reliability
+across the Diablo II console ports. Do not settle for superficial implementations, partial functionality,
+placeholders, temporary workarounds, or features that merely appear to work. Every gameplay mechanic, subsystem,
+interface, and interaction must be thoroughly implemented, integrated, tested, and validated against the original
+PC version, accounting for necessary platform-specific adaptations. Investigate not only whether individual
+features work, but whether they work correctly together under normal gameplay, prolonged gameplay, unusual
+circumstances, and edge cases. Passing existing tests, compiling successfully, booting into the game, or reaching
+a playable state does not constitute completion. Continuously identify, investigate, correct, and independently
+verify functional deficiencies, behavioral discrepancies, regressions, performance bottlenecks, stability issues,
+and incomplete implementations. The ultimate standard is a faithful, fully functional, stable, polished, and
+hardware-validated console port that can be played from beginning to end as intended."
+- Act I: soak autopilots (30+ min across areas, saves, panels, loads: heap growth, leaks, stalls); combined
+  feature and edge-case tests (quests with save/reload, death/respawn, full inventory, vendor edge cases);
+  nothing is marked complete without PC-1.10 verification and the user's real-hardware check; keep the
+  known-gaps lists in HANDOFF and PS2_HW_TEST_CARD.md honest.
+- Parity (user): functionality, fidelity (PC 1.10), completeness and performance (60 fps) equal on PS2 and
+  Xbox, except console labels and controls. Flag every PS2 gain the Xbox needs (and new .c files: add
+  "NEW SOURCE: <path>" to the version's handoff note).
+
 ## DEFERRED - AWAITING EXPLICIT AUTHORIZATION (user, 2026-11-29)
 - Cross-platform multiplayer server on Mudbox (PS2 + Xbox ports); see D:\D2PS2\tree\docs\DEFERRED_MULTIPLAYER.md
   (canonical: D:\D2Xbox\docs\DEFERRED_MULTIPLAYER.md). Do not implement, prototype, refactor for or deploy it
