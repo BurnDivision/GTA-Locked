@@ -47,6 +47,12 @@ hardware-validated console port that can be played from beginning to end as inte
   Xbox, except console labels and controls. Flag every PS2 gain the Xbox needs (and new .c files: add
   "NEW SOURCE: <path>" to the version's handoff note).
 
+## PERFORMANCE, TIMING AND GAMEPLAY FIDELITY DIRECTIVE (user, 2026-12-01; BINDING)
+Full text: D:\D2PS2\tree\docs\PERF_FIDELITY_DIRECTIVE.md (canonical D:\D2Xbox\docs\). 60 fps primary target;
+fixed 25 Hz simulation with interpolated rendering; render rate never changes game speed (multi-rate determinism
+test); never trade fidelity/content for fps; instrumentation, heavy-scene benchmarks, endurance; independent
+verification; per-section audit (docs/DIRECTIVE_AUDIT_PS2.md).
+
 ## BUILD DELIVERY (user, 2026-11-30)
 - No uploads to file hosts (gofile etc.); older gofile links in notes are superseded.
 - Builds go to the PS2's MX4SIO by FTP only on the user's go, while the PS2 is running: MD5 integrity check,
